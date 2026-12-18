@@ -2,11 +2,11 @@
 
 начинающий специалист иб.
 
-web / bug bounty / osint / reverse (ebal) / python (little bit)
+SOC L1 / OSINT / Threat Intelligence
 
 ## тяжелый металл:
 
-- *[htb-writeups](https://github.com/IlariaXSS/htb_writeups)* - пошаговые разборы некоторых пройденных мной машин hack the box;
+- *[htb-writeups](https://github.com/IlariaXSS/htb_writeups)* - пошаговый разбор некоторых кейсов с Hack The Box;
 - *scripts* - скрипты на python (не факт);
 
 ## base:
