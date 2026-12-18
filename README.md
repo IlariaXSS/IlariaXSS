@@ -6,7 +6,7 @@ web / bug bounty / osint / reverse (ebal) / python (little bit)
 
 ## тяжелый металл:
 
-- *[htb-writeups](https://github.com/IlariaXSS/htb_writeups)* - пошаговые разборы пройденных машин hack the box;
+- *[htb-writeups](https://github.com/IlariaXSS/htb_writeups)* - пошаговые разборы некоторых пройденных мной машин hack the box;
 - *scripts* - скрипты на python (не факт);
 
 ## base:
